@@ -5,7 +5,7 @@ import { authOptions } from "@/lib/auth";
 import { SearchInput } from "./_components/search-input";
 import { Button } from "@/components/ui/button";
 import { BookOpen, Clock, Users } from "lucide-react";
-import Image from "next/image";
+import { CourseImage } from "@/components/course-image";
 import Link from "next/link";
 import { Course, Purchase } from "@prisma/client";
 
@@ -142,8 +142,8 @@ export default async function SearchPage({
                             className="group bg-card rounded-2xl overflow-hidden border shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-[1.02]"
                         >
                             <div className="relative w-full aspect-[16/9]">
-                                <Image
-                                    src={course.imageUrl || "/placeholder.png"}
+                                <CourseImage
+                                    src={course.imageUrl}
                                     alt={course.title}
                                     fill
                                     className="object-cover group-hover:scale-105 transition-transform duration-300"

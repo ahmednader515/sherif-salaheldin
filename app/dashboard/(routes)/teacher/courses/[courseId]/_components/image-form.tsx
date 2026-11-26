@@ -8,7 +8,7 @@ import { ImageIcon, Pencil, PlusCircle } from "lucide-react";
 import { useState } from "react";
 import toast from "react-hot-toast";
 import { Course } from "@prisma/client";
-import Image from "next/image";
+import { CourseImage } from "@/components/course-image";
 import { FileUpload } from "@/components/file-upload";
 
 interface ImageFormProps {
@@ -64,7 +64,7 @@ export const ImageForm = ({
                     </div>
                 ) : (
                     <div className="relative aspect-video mt-2">
-                        <Image
+                        <CourseImage
                             alt="Upload"
                             fill
                             className="object-cover rounded-md"

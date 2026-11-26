@@ -3,6 +3,7 @@
 import { formatPrice } from "@/lib/format";
 import Link from "next/link";
 import Image from "next/image";
+import { CourseImage } from "@/components/course-image";
 import { Progress } from "@/components/ui/progress";
 
 interface CourseCardProps {
@@ -33,7 +34,7 @@ export const CourseCard = ({
         <Link href={`/courses/${id}`}>
             <div className="group hover:shadow-sm transition overflow-hidden border rounded-lg p-3 h-full">
                 <div className="relative w-full aspect-video rounded-md overflow-hidden">
-                    <Image
+                    <CourseImage
                         fill
                         className="object-cover"
                         alt={title}

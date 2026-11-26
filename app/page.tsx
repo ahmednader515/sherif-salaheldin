@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Star, Users, BookOpen, Award, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { CourseImage } from "@/components/course-image";
 import { Navbar } from "@/components/navbar";
 import { ScrollProgress } from "@/components/scroll-progress";
 import { useEffect, useState } from "react";
@@ -362,8 +363,8 @@ export default function HomePage() {
                     className="group w-full sm:w-80 md:w-72 lg:w-80 bg-card rounded-xl overflow-hidden border shadow-sm hover:shadow-md transition-all"
                   >
                     <div className="relative w-full aspect-video">
-                      <Image
-                        src={course.imageUrl || "/placeholder.png"}
+                      <CourseImage
+                        src={course.imageUrl}
                         alt={course.title}
                         fill
                         className="object-cover rounded-t-xl"

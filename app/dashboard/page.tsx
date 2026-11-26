@@ -7,7 +7,7 @@ import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
 import { BookOpen, Play, Clock, Trophy, Wallet, TrendingUp, BookOpen as BookOpenIcon } from "lucide-react";
 import Link from "next/link";
-import Image from "next/image";
+import { CourseImage } from "@/components/course-image";
 import { Course, Purchase, Chapter } from "@prisma/client";
 
 type CourseWithProgress = Course & {
@@ -308,8 +308,8 @@ const CoursesPage = async () => {
             <div className="grid grid-cols-1 lg:grid-cols-2">
               {/* Image Section */}
               <div className="relative h-64 lg:h-full">
-                <Image
-                  src={lastWatchedChapter.chapter.course.imageUrl || "/placeholder.png"}
+                <CourseImage
+                  src={lastWatchedChapter.chapter.course.imageUrl}
                   alt={lastWatchedChapter.chapter.course.title}
                   fill
                   className="object-cover"
@@ -407,8 +407,8 @@ const CoursesPage = async () => {
               className="group bg-card rounded-2xl overflow-hidden border shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-[1.02]"
             >
               <div className="relative w-full aspect-[16/9]">
-                <Image
-                  src={course.imageUrl || "/placeholder.png"}
+                <CourseImage
+                  src={course.imageUrl}
                   alt={course.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
