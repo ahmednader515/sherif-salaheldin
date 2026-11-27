@@ -57,7 +57,7 @@ export default async function CourseIdPage({
         course.title,
         course.description,
         course.imageUrl,
-        course.price,
+        course.price !== null && course.price !== undefined,
         course.chapters.some(chapter => chapter.isPublished)
     ];
 
