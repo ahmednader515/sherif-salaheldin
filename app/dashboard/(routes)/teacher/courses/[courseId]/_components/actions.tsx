@@ -51,7 +51,7 @@ export const Actions = ({
     const publishButton = (
         <Button
             onClick={onClick}
-            disabled={disabled || isLoading}
+            disabled={(!isPublished && disabled) || isLoading}
             className="bg-brand hover:bg-brand/90 text-white"
             size="sm"
         >
@@ -99,4 +99,4 @@ export const Actions = ({
             )}
         </div>
     )
-} 
+}
